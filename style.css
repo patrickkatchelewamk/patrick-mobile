@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@media (prefers-reduced-motion: no-preference) {
+    html {scroll-behavior: smooth;}
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    background-color: whitesmoke;
+    color: black;
+}
+a:focus-visible {
+    outline: 3px solid royalblue;
+    outline-offset: 3px;
+}
+.entete {
+    position: sticky;
+    top: 0;
+    z-index:10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    gap: 6px 20px;
+    padding:12px 20px ;
+    background-color: rgba(0, 0, 0, 0.88);
+}
+.logo {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu {
+    display: flex;
+    gap: 16px;
+    font-size: 0.9rem;
+}
+.menu a {
+    color: gainsboro;
+    text-decoration: none;
+}
+.menu a:hover {
+    color: white; 
+}
+.hero {
+    padding: 20px 15px 0;
+    text-align: center;
+    background-color: black;
+    color: white;
+    overflow: hidden;
+}
+.hero h1 {
+    font-size: 1.6rem;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+.hero p {
+    margin-bottom: 24px;
+    color: gainsboro;
+}
+.boutons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+.bouton {
+    display: inline-block;
+    padding: 10px;
+    background-color: royalblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 100px;
+}
+.bouton:hover {
+    background-color: mediumblue;
+}
+.lien {
+    color: royalblue;
+    text-decoration:none;
+}
+.lien::after {
+    content: ">";
+}
+.lien:hover{
+    text-decoration: underline;
+}
+.lien-clair {
+    color: lightblue;
+}
+.photo-hero{
+    display: block;
+    width: 90%;
+    max-width: 200px;
+    margin: 40px auto 0;
+    border-radius: 24px 24px 0 0;
+}
+.section {
+    padding: 12px;
+}
+.section-fin {
+    padding-bottom: 12px;
+}
+.grille {
+    display: grid;
+    gap: 12px;
+}
+.carte {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 36px 20px 0;
+    text-align: center;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+.carte h2 {
+    font-size: 2rem;
+}
+.carte h3 {
+    font-size: 1.5rem;
+}
+.carte p { 
+    margin: 6px 0 10px;
+    color: dimgray;
+}
+.visuel {
+    width:100%;
+    min-height: 220px;
+    margin-top: 24px;
+    background-size: cover;
+    background-position: center;
+}
+.visuel-1 {
+    background-image: url("images/telephone/telephone-02.jpg"), linear-gradient(135deg,mediumblue,royalblue);
+    min-height: 280px;
+}
+.visuel-2{
+    background-image: url("images/ecouteur/ecouteur-02.jpg"), linear-gradient(135deg,gainsboro,lightsteelblue);  
+}
+.visuel-3 {
+    background-image: url("images/chargeur/chargeur-03.jpg"), linear-gradient(135deg,wheat,sandybrown);  
+}
+.visuel-4 {
+    background-image: url("images/coque/coque-02.jpg"), linear-gradient(135deg,mediumpurple,plum);  
+}
+.visuel-5 {
+    background-image: url("images/montre/montre-01.jpg"), linear-gradient(135deg,darkslategray,teal);  
+}
+.visuel-6 {
+    background-image: url(images/protege-objectif/protection-02.jpg), linear-gradient(135deg, darkorange,sandybrown);
+}
+.visuel-7 {
+    background-image: url(images/blindage/Blindages-03.jpg), linear-gradient(135deg, steelblue, lightskyblue);
+}
+.visuel-8 {
+    background-image: url(images/ecran/ecran-04.jpg), linear-gradient(135deg,slategray,lightsteelblue);
+}
+.visuel-9 {
+     background-image: url(images/batterie/batterie-06.jpg), linear-gradient(135deg,teal,lightseagreen);
+}
+.avantages {
+    display: grid;
+    gap: 28px;
+    padding: 60px 20px;
+    text-align: center;
+}
+.avantage h3 {
+    margin-bottom: 6px;
+}
+.avantage p {
+    color: dimgray;
+}
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.contact p {
+    margin-bottom: 24px;
+    color: gainsboro;
+}
+.pied {
+    padding: 20px;
+    text-align: center;
+    font-size: 0.85rem;
+    color: dimgray;
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 30px 15px 0;
+    }
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+    .hero p {
+        font-size: 0.9rem;
+        margin-bottom: 16px;
+    }
+    .bouton .bouton {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+    .telephone {
+        width:130px;
+        height: 230px;
+        margin-top: 24px;
+    }
+}
+
+@media (min-width:768px) {
+    .entete {
+        padding: 14px 40px;
+    }
+    .hero {
+        padding-top: 40px;
+    }
+    .hero h1{
+        font-size: 2,4rem;
+    }
+    .grille{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+    .carte h2 {
+        font-size: 2.6rem;
+    }
+    .visuel-1 {
+        min-height: 300px;
+    }
+    .avantages {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 80px 40px;
+    }
+}
