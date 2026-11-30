@@ -244,3 +244,6 @@ a:focus-visible {
         padding: 80px 40px;
     }
 }
+.contact .bouton {
+    margin: 6px 6px;
+}
